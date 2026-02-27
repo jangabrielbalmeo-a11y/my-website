@@ -1,0 +1,34 @@
+[
+    {
+        "image": "Assets/Apple.png",
+        "name": "Apple"
+    },
+    {
+        "image": "Assets/Grapes.png",
+        "name": "Grapes"
+    },
+    {
+        "image": "Assets/Pitaya.png",
+        "name": "Pitaya"
+    },
+    {
+        "image": "Assets/Orange.png",
+        "name": "Orange"
+    },
+    {
+        "image": "Assets/Pear.png",
+        "name": "Pear"
+    },
+    {
+        "image": "Assets/Strawberry.png",
+        "name": "Strawberry"
+    },
+    {
+        "image": "Assets/Watermelon.png",
+        "name": "Watermelon"
+    },
+    {
+        "image": "Assets/Mango.png",
+        "name": "Mango"
+    }
+]

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fruit Memory</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Memory Cards</h1>
+    <div class="main">
+      <div class="grid-container"></div>
+      <aside class="sidebar">
+        <p>Score: <span class="score"></span></p>
+        <div class="stats">
+          <p>Time: <span class="timer"></span></p>
+          <div class="best-container">
+            <p>Best times:</p>
+            <ol class="best-list">
+              <li>—</li>
+              <li>—</li>
+              <li>—</li>
+              <li>—</li>
+              <li>—</li>
+            </ol>
+          </div>
+        </div>
+        <div class="actions">
+          <button onclick="Start()">Start</button>
+          <button onclick="restart()">Restart</button>
+        </div>
+      </aside>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
